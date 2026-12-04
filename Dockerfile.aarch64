@@ -9,8 +9,7 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=Brave \
-    PIXELFLUX_WAYLAND=true \
-    NO_DECOR=true
+    PIXELFLUX_WAYLAND=true
 
 RUN \
   echo "**** add icon ****" && \
