@@ -10,7 +10,7 @@ base-files                      13.8+deb13u8                          deb
 base-passwd                     3.6.7                                 deb       
 bash                            5.2.37-2+b10                          deb       
 bash-completion                 1:2.16.0-7                            deb       
-brave-browser                   1.100.62                              deb       
+brave-browser                   1.101.63                              deb       
 brave-keyring                   1.20                                  deb       
 breeze-cursor-theme             4:6.3.5-1                             deb       
 breeze-icon-theme               4:5.116.0-1                           deb       
