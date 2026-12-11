@@ -11,7 +11,7 @@ base-passwd                     3.6.7                                 deb
 bash                            5.2.37-2+b10                          deb       
 bash-completion                 1:2.16.0-7                            deb       
 brave-keyring                   1.20                                  deb       
-brave-origin-nightly            1.103.7                               deb       
+brave-origin-nightly            1.103.31                              deb       
 breeze-cursor-theme             4:6.3.5-1                             deb       
 breeze-icon-theme               4:5.116.0-1                           deb       
 bsd-mailx                       8.1.2-0.20220412cvs-1.1               deb       
