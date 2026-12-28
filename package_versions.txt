@@ -11,7 +11,7 @@ base-passwd                     3.6.7                                 deb
 bash                            5.2.37-2+b10                          deb       
 bash-completion                 1:2.16.0-7                            deb       
 brave-keyring                   1.20                                  deb       
-brave-origin-nightly            1.104.26                              deb       
+brave-origin-nightly            1.104.30                              deb       
 breeze-cursor-theme             4:6.3.5-1                             deb       
 breeze-icon-theme               4:5.116.0-1                           deb       
 bsd-mailx                       8.1.2-0.20220412cvs-1.1               deb       
@@ -526,7 +526,7 @@ sensible-utils                  0.0.25                                deb
 shared-mime-info                2.4-5+b2                              deb       
 sqv                             1.3.0-3+b2                            deb       
 ssl-cert                        1.1.3                                 deb       
-sudo                            1.9.16p2-3+deb13u5                    deb       
+sudo                            1.9.16p2-3+deb13u9                    deb       
 systemd                         257.13-1~deb13u1                      deb       
 systemd-cryptsetup              257.13-1~deb13u1                      deb       
 systemd-timesyncd               257.13-1~deb13u1                      deb       
